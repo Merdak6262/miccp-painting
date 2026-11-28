@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MICCP Painting Services | Sydney</title>
+<meta name="description" content="Professional residential and commercial painting services in Sydney, Australia. Request a free quote from MICCP Painting Services.">
+
+<style>
+:root {
+  --teal: #087f80;
+  --dark: #173c3c;
+  --green: #83aa68;
+  --light: #f4f8f6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #263636;
+  background: var(--light);
+  line-height: 1.6;
+}
+header {
+  background: white;
+  padding: 15px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 12px #00000010;
+}
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: var(--teal);
+}
+.logo span { color: var(--green); }
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+nav a:hover { color: var(--teal); }
+.hero {
+  min-height: 490px;
+  display: flex;
+  align-items: center;
+  padding: 70px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, #123d3be8, #123d3b85),
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80") center/cover;
+}
+.hero-content { max-width: 650px; }
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  margin: 10px 0 20px;
+}
+.hero p { font-size: 18px; }
+.button {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+}
+.button:hover { background: var(--teal); }
+section { padding: 65px 8%; }
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.section-title h2 {
+  color: var(--dark);
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+.section-title p { color: #667575; }
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+.services {
+  background: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.service-card {
+  padding: 25px;
+  background: var(--light);
+  border-radius: 9px;
+  border-bottom: 4px solid var(--green);
+}
+.service-card h3 { color: var(--teal); }
+.service-card .symbol {
+  font-size: 30px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+.gallery-item {
+  height: 190px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #dce8e3, #a9c6b6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #42645a;
+  font-weight: bold;
+}
+.quote {
+  background: #eaf2ee;
+}
+form {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px #0000000b;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin: 13px 0 5px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd8d2;
+  border-radius: 5px;
+  font: inherit;
+}
+textarea { min-height: 110px; resize: vertical; }
+form .button { width: 100%; margin-top: 20px; }
+#message {
+  display: none;
+  padding: 12px;
+  margin-top: 15px;
+  background: #e4f4e7;
+  color: #245c32;
+  border-radius: 5px;
+  text-align: center;
+}
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+footer p { margin: 5px; }
+@media(max-width:650px) {
+  header { justify-content: center; gap: 12px; }
+  nav { text-align: center; }
+  nav a { display: inline-block; margin: 5px; }
+  .hero { padding: 65px 7%; }
+  section { padding: 48px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MICCP <span>PAINTING SERVICES</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p>PROFESSIONAL PAINTING SERVICES IN SYDNEY</p>
+    <h1>Bring Your Space to Life with Quality Painting</h1>
+    <p>
+      Professional residential and commercial painting services.
+      Quality workmanship, attention to detail and a fresh new look
+      for your property.
+    </p>
+    <a class="button" href="#contact">GET A FREE QUOTE</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div class="section-title">
+      <h2>About MICCP Painting Services</h2>
+      <p>Professional Painting. Quality Results.</p>
+    </div>
+    <p>
+      MICCP Painting Services provides residential and commercial
+      painting services across Sydney. We focus on quality finishes,
+      careful preparation and professional service.
+    </p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-title">
+    <h2>Our Painting Services</h2>
+    <p>Painting solutions for residential and commercial properties.</p>
+  </div>
+
+  <div class="grid">
+    <div class="service-card">
+      <div class="symbol">🏠</div>
+      <h3>Interior Painting</h3>
+      <p>Professional painting for interior walls and living spaces.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🏢</div>
+      <h3>Exterior Painting</h3>
+      <p>Refresh and protect your property's exterior surfaces.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🎨</div>
+      <h3>Ceiling Painting</h3>
+      <p>Clean and professional ceiling painting finishes.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🚪</div>
+      <h3>Doors & Windows</h3>
+      <p>Careful painting of doors, windows and related surfaces.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🏡</div>
+      <h3>Residential Painting</h3>
+      <p>Painting services for homes, apartments and residential properties.</p>
+    </div>
+    <div class="service-card">
+      <div class="symbol">🏬</div>
+      <h3>Commercial Painting</h3>
+      <p>Painting services for offices, shops and commercial spaces.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-title">
+    <h2>Our Recent Projects</h2>
+    <p>Project photos will be added here.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">Project Photo 01</div>
+    <div class="gallery-item">Project Photo 02</div>
+    <div class="gallery-item">Project Photo 03</div>
+    <div class="gallery-item">Project Photo 04</div>
+  </div>
+</section>
+
+<section class="quote" id="contact">
+  <div class="section-title">
+    <h2>Request a Free Quote</h2>
+    <p>Tell us about your painting project.</p>
+  </div>
+
+  <form id="quoteForm">
+    <label for="name">Full Name</label>
+    <input id="name" type="text" required placeholder="Your full name">
+
+    <label for="phone">Phone Number</label>
+    <input id="phone" type="tel" required placeholder="+61">
+
+    <label for="email">Email Address</label>
+    <input id="email" type="email" placeholder="Your email address">
+
+    <label for="service">Service Required</label>
+    <select id="service" required>
+      <option value="">Select a service</option>
+      <option>Interior Painting</option>
+      <option>Exterior Painting</option>
+      <option>Ceiling Painting</option>
+      <option>Doors & Windows Painting</option>
+      <option>Residential Painting</option>
+      <option>Commercial Painting</option>
+    </select>
+
+    <label for="property">Property Type</label>
+    <select id="property">
+      <option>Residential</option>
+      <option>Commercial</option>
+    </select>
+
+    <label for="suburb">Sydney Suburb</label>
+    <input id="suburb" type="text" placeholder="e.g. Parramatta">
+
+    <label for="details">Project Details</label>
+    <textarea id="details" placeholder="Tell us about your project..."></textarea>
+
+    <button class="button" type="submit">SUBMIT REQUEST</button>
+    <div id="message">
+      Thank you! This is a demo form. Your request has not been sent.
+    </div>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><strong>MICCP PAINTING SERVICES</strong></p>
+  <p>Professional Painting Services | Sydney, Australia</p>
+  <p>© 2026 MICCP Painting Services. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("quoteForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  document.getElementById("message").style.display = "block";
+});
+</script>
+
+</body>
+</html>
